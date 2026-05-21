@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* 
+  TODO: Add actual Gmarket Sans font files to /public/fonts before deployment.
+*/
+@font-face {
+  font-family: "Gmarket Sans";
+  src: url("/fonts/GmarketSansTTFMedium.ttf") format("truetype"),
+       url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gmarket Sans";
+  src: url("/fonts/GmarketSansTTFBold.ttf") format("truetype"),
+       url("https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body,
+#root,
+.app,
+.app-shell,
+.mobile-app,
+.screen,
+.screen *,
+button,
+input,
+select,
+textarea {
+  font-family: "Gmarket Sans", "Pretendard", "Noto Sans KR", sans-serif;
+}
+
+/* Custom styles for organic high-school aesthetic */
+.custom-shadow {
+  box-shadow: 0px 4px 20px rgba(79, 111, 0, 0.08);
+}
+
+.shadow-active {
+  box-shadow: 0px 8px 24px rgba(79, 111, 0, 0.12);
+}
+
+.hero-gradient {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.65) 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
